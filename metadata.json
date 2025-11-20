@@ -1,0 +1,5 @@
+{
+  "name": "Planificateur Excel Pro",
+  "description": "Application optimisée pour le traitement en lot de fichiers de planning Excel. Remplace automatiquement les codes horaires par leurs créneaux correspondants et fusionne les résultats.",
+  "requestFramePermissions": []
+}
